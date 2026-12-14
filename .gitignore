@@ -1,0 +1,23 @@
+# 依赖（含指向本地桌面版依赖的软链）
+node_modules
+**/node_modules
+
+# 构建产物
+dist/
+build/
+out/
+**/dist/
+
+# 打包 / 缓存
+*.zip
+*.tgz
+*.log
+.DS_Store
+*.local
+
+# 本地工作数据与编辑器内部文件
+.workbuddy/
+.wbapp_*.genie
+
+# 运行时生成的可选资源（由构建脚本产出）
+shells/web/dist/
